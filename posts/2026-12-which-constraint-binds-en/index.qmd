@@ -12,7 +12,7 @@ image-alt: "Welfare effects of seven support instruments at the same budget, by 
 ---
 
 ::: {.callout-note appearance="simple"}
-**Korean version** — [VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다](../2026-12-which-constraint-binds-ko/)
+**Korean version** — [벤처 돕는 세액공제의 역설, VC 투자받는 기업 줄인다](../2026-12-which-constraint-binds-ko/)
 
 This note summarizes the working paper [Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits](https://khdouble.github.io/files/wp/which-constraint-binds-credit-guarantees-public-vc-rd-tax-credits.pdf) (November 2026) without equations.
 :::
