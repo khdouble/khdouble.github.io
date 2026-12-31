@@ -1,0 +1,119 @@
+---
+title: "Fund What Is Scarce"
+subtitle: "Loans, public venture capital and R&D tax credits for young firms, compared at the same budget"
+description: "Governments support young innovative firms with loan guarantees, public venture capital and R&D tax credits. Compared at the same budget in a model of the Korean economy, loans do the most and the tax credit the least. Whether the tax credit and public venture capital work at all depends on whether venture money is short."
+date: 2026-12-31
+categories: [English, Venture Capital, Fiscal Policy]
+lang: en
+image: figures/figure1_same_budget.png
+body-classes: article
+note: which-constraint-binds
+image-alt: "Welfare effects of seven support instruments at the same budget, by how scarce initial-stage venture money is"
+---
+
+::: {.callout-note appearance="simple"}
+**Korean version** — [같은 재정이라면 세액공제보다 대출의 효과가 컸다](../2026-12-which-constraint-binds-ko/)
+
+This note summarizes the working paper [Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits](https://khdouble.github.io/files/wp/which-constraint-binds-credit-guarantees-public-vc-rd-tax-credits.pdf) (November 2026) without equations.
+:::
+
+## In brief
+
+- At the same budget, two kinds of loan support do the most: guaranteed loans to firms that already have venture capital (VC), and higher bank loan limits.
+- The R&D tax credit does the least. When VC-backed firms can use all of it, it lowers welfare, because each funded firm needs a larger round and a fixed pool of venture money reaches fewer firms.
+- Whether the tax credit and public venture capital work depends on whether venture money is short. The same pattern appears in all 76 hypothetical economies in the paper.
+- Published Korean data do not show whether follow-on venture money is short. A count of firms applying for follow-on rounds would settle it.
+
+## The question
+
+Governments help young innovative firms in several ways. They guarantee bank loans, invest in private VC funds, and give tax credits for research spending. Many studies evaluate one of these programs at a time. Few ask which one achieves more for the same money.
+
+The paper does this in a model fitted to the Korean economy, where all of these programs operate at scale. Each instrument in Table 1 runs for twenty years and costs the same: 0.01 percent of one year's consumption, in present value.
+
+| Instrument | What it does | In Korea |
+|:---|:------|:------|
+| Loans to VC-backed firms | Adds a guaranteed bank loan to a follow-on VC round | Investment-linked guarantees: KRW 0.24–0.37 trillion a year, 4–7% of VC investment |
+| Bank credit lines | Raises the amount a firm can borrow against a public guarantee | KRW 91 trillion of guarantees outstanding at the two national funds, end of 2024 |
+| Guarantee fee cut | Lowers the fee that guaranteed borrowers pay | Same programs |
+| Public VC funding | Puts public money into privately managed VC funds, at the initial or the follow-on stage | Korea Fund of Funds: KRW 17.0 trillion committed by the end of 2025 |
+| R&D tax credit | Returns part of research spending through the tax system | 25% of current R&D spending for small and medium-sized firms |
+
+: Table 1. The instruments compared
+
+The tax credit appears twice. A firm that makes a loss owes no tax, so it cannot use the credit right away and has to carry it forward, and most VC-backed firms make losses. The paper therefore looks at a credit of which VC-backed firms can use only 20 percent and at one they can use in full.
+
+## Loans came first, the tax credit last
+
+Korean statistics do not reveal how scarce venture money is for firms seeking their first round. Figure 1 therefore shows three cases, in which one in five applicants, one in two, or all of them are funded.
+
+![Figure 1. Welfare effects at the same budget. Each instrument runs for twenty years. Gains are expressed as an equivalent permanent rise in consumption. "Usable" is the share of the additional credit that VC-backed firms can use. *Off the scale, bar shortened; this result requires raising the loan limit by about 12 percent.](figures/figure1_same_budget.png){fig-alt="Bar charts of the welfare effects of seven instruments when initial-stage venture money is very scarce, scarce and sufficient. Loans to VC-backed firms and bank credit lines take the first two places in all three cases, and the fully usable tax credit is last."}
+
+The two loan instruments take the first two places in every case. Loans to VC-backed firms lead when initial money is scarce, and bank credit lines lead by a small margin when it is not. Public VC funding at the follow-on stage achieves between one fifth and two fifths as much as credit lines. It has one advantage that this comparison leaves out: in the model, the funds pay back more than the government puts in, so the net cost is below zero.
+
+The fee cut does little, because more than 80 percent of the money goes to firms that already had a guarantee. The tax credit lowers welfare in all three cases when VC-backed firms can use it in full, and has almost no effect when they can use a fifth of it.
+
+The figure of 555.3 in the middle case needs care. There, a small increase in lending costs the budget almost nothing, so spending the same amount as the other instruments takes a much larger policy, a rise of about 12 percent in the loan limit. The number reflects the size of that policy. For each 1 percent increase in the limit, loans to VC-backed firms gain less than half as much as bank credit lines.
+
+## Why a tax credit can mean fewer funded firms
+
+A tax credit makes researchers cheaper, so one would expect more innovation. That is true for each firm that gets funded. It need not be true for all firms together when the pool of venture money is fixed. Figure 2 follows a 1 percent fall in research costs.
+
+![Figure 2. What happens when a tax credit lowers research costs by 1 percent. An illustration that holds wages, the set of applicants and total VC money fixed and leaves out the funds' management costs.](figures/figure2_tax_credit_mechanism.png){fig-alt="Bar chart. When research costs fall by 1 percent, researchers and VC money per funded firm each rise by 2 percent and innovation per firm by 1 percent, while the number of funded firms falls by 2 percent and the total innovation of VC-backed firms by 1 percent."}
+
+Each funded firm hires 2 percent more researchers. The credit arrives only after salaries have been paid, so the VC fund has to advance the money, and each firm needs 2 percent more of it. With the same total, 2 percent fewer firms are funded. The firms that remain innovate only 1 percent more, because doubling a research team does not double its results. In total, innovation by VC-backed firms falls by 1 percent.
+
+Paying the credit in cash to loss-making firms does not remove the problem. If the cash arrives on payday, the welfare loss shrinks by half to three quarters, but a loss remains.
+
+Loans to VC-backed firms work the other way. The bank covers part of what each firm needs, so the same venture money reaches more firms.
+
+## What matters is whether venture money is short
+
+To see whether this is specific to Korea, the paper keeps Korean technology and preferences and changes only the amounts of venture money and loan guarantees. This gives 76 hypothetical economies.
+
+![Figure 3. Venture money and policy effects. Each dot is one hypothetical economy; venture money is more plentiful to the right. Effects are computed for the long run, without the start and the end of the policy, so the values for Korea differ slightly from Figure 1.](figures/figure3_when_vc_money_is_scarce.png){fig-alt="Two scatter plots of 76 hypothetical economies. The fully usable tax credit raises welfare only in the 17 economies with enough venture money and lowers it in the other 59. Follow-on public VC funding raises welfare in the 59 economies where follow-on money is short and has no effect in the other 17."}
+
+The fully usable tax credit raises welfare in the 17 economies where venture money is sufficient at both stages and lowers it in the other 59. Public funding at the follow-on stage has an effect only where follow-on money is short. Neither rule has an exception. In 57 of the 59 economies where venture money is short, the two loan instruments rank first and second.
+
+Table 2 applies this to types of financial structure. The types use only each country's VC investment and guarantee volume and are not forecasts for those countries.
+
+| Type | Venture money | Most effective | Public VC funding (follow-on) | Tax credit (fully usable) |
+|:--|:--|:----|:--|:--|
+| Korea | Short | Loans to VC-backed firms or bank credit lines | Raises welfare | Lowers welfare |
+| Japan type | Very short | Loans to VC-backed firms | Raises welfare | Lowers welfare |
+| Europe type | Short | Loans to VC-backed firms or bank credit lines | Raises welfare | Lowers welfare |
+| US type | Sufficient | Bank credit lines in most cases | No effect | Raises welfare |
+
+: Table 2. Policy effects by type of financial structure
+
+## What would change the answer
+
+The results rest on assumptions, and three of them matter most. The first is the share of VC-backed firms that seek a follow-on round. Korean statistics count the firms that receive one but not those that ask for one.
+
+| Assumption | Results hold if | Otherwise |
+|:---|:-----|:-----|
+| Firms seeking a follow-on round | At least 85% of VC-backed firms do | At 80%, follow-on money is sufficient in two of the three cases. Loans to VC-backed firms and follow-on public funding lose their effect, and initial-stage public funding ranks second behind bank credit lines |
+| Response of private VC to demand | Supply rises by at most 0.75% when demand rises by 1% | At 1%, bank credit lines come first, loans to VC-backed firms lose most of their effect, and the tax credit turns positive |
+| Contribution of young firms' innovation to growth | At least half the assumed strength | At a tenth or less, the two loan instruments rank last |
+
+: Table 3. Key assumptions
+
+Bank credit lines are the most dependable: they rank first or second at every follow-on share tested. The model also understates how often guaranteed loans default, by a factor of about six. Raising guarantee losses six- to eightfold cuts the gains from the loan instruments by 7 to 22 percent, but they stay in the first two places and the tax credit stays last.
+
+## What it means for policy
+
+- **Find the stage that is short of money before deciding how much public VC funding to provide.** Public money added where private money is already sufficient has no effect.
+- **There is room for more lending to VC-backed firms in Korea**, where investment-linked guarantees amount to 4–7 percent of VC investment. This holds as long as follow-on money is short.
+- **For guarantees, raise loan limits rather than cut fees.** Higher limits help the firms that cannot borrow enough. Fee cuts mostly go to firms that already can.
+- **Be cautious about making tax credits refundable while venture money is short.**
+- **Cost new programs together with existing ones.** In the model, 87 to 98 percent of the spending on the two loan instruments is existing tax credit paid on additional research payroll, and guarantee losses are the small remainder.
+- **Collect data on applications.** Counts of firms applying for first and follow-on rounds would show at which stage Korean venture money is short.
+
+The comparison is for a small policy in a model, so it does not say how large the budget should be. It also leaves out the possibility that more venture money raises company valuations, and it does not ask who gains among households.
+
+## Working paper
+
+The model, the estimation and the full results are in the [working paper (PDF)](https://khdouble.github.io/files/wp/which-constraint-binds-credit-guarantees-public-vc-rd-tax-credits.pdf).
+
+### Suggested citation
+
+> Kim, Hyunhak (2026). "Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits." Working Paper, November.
