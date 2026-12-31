@@ -1,7 +1,7 @@
 ---
-title: "Fund What Is Scarce"
-subtitle: "Loans, public venture capital and R&D tax credits for young firms, compared at the same budget"
-description: "Governments support young innovative firms with loan guarantees, public venture capital and R&D tax credits. Compared at the same budget in a model of the Korean economy, loans do the most and the tax credit the least. Whether the tax credit and public venture capital work at all depends on whether venture money is short."
+title: "When Venture Capital Runs Short, Tax Credits Can Backfire"
+subtitle: "Loans, public venture capital and R&D tax credits for start-ups, compared at the same budget"
+description: "When venture money is short, an R&D tax credit makes each funded start-up need a larger round, so fewer of them get funded. In a model of the Korean economy, the same budget does more as loans to VC-backed firms or as higher bank loan limits."
 date: 2026-12-31
 categories: [English, Venture Capital, Fiscal Policy]
 lang: en
@@ -12,7 +12,7 @@ image-alt: "Welfare effects of seven support instruments at the same budget, by 
 ---
 
 ::: {.callout-note appearance="simple"}
-**Korean version** — [같은 재정이라면 세액공제보다 대출의 효과가 컸다](../2026-12-which-constraint-binds-ko/)
+**Korean version** — [VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다](../2026-12-which-constraint-binds-ko/)
 
 This note summarizes the working paper [Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits](https://khdouble.github.io/files/wp/which-constraint-binds-credit-guarantees-public-vc-rd-tax-credits.pdf) (November 2026) without equations.
 :::

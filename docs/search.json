@@ -92,63 +92,63 @@
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "",
-    "text": "English version — Fund What Is Scarce\n본고는 Working Paper Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits(2026년 11월)의 주요 내용을 수식 없이 정리한 것이다."
+    "text": "English version — When Venture Capital Runs Short, Tax Credits Can Backfire\n본고는 Working Paper Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits(2026년 11월)의 주요 내용을 수식 없이 정리한 것이다."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html#요약",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html#요약",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "요약",
     "text": "요약\n\n같은 재정을 지출할 경우 벤처캐피탈(VC) 투자기업에 대한 연계 후속대출과 은행 대출한도 확대의 효과가 가장 컸다.\nR&D 세액공제의 효과는 가장 작았으며, VC 투자기업이 공제를 전액 활용할 수 있는 경우에는 후생이 감소하였다. 기업당 투자 규모가 커지면서 한정된 VC 자금으로 투자받는 기업의 수가 줄어든 데 기인한다.\n세액공제와 공공 출자의 효과는 VC 자금이 부족한지에 따라 달라졌다. 이는 VC 자금과 보증 규모를 달리한 76개 가상 경제에서도 확인되었다.\n다만 한국의 후속투자 자금이 실제로 부족한지는 현재 공표되는 통계로 판단하기 어렵다. 후속투자 신청 현황에 대한 통계를 갖출 필요가 있다."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html#검토-배경",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html#검토-배경",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "검토 배경",
     "text": "검토 배경\n정부는 여러 경로로 벤처·혁신기업을 지원하고 있다. 신용보증으로 은행 대출을 뒷받침하고, 모태펀드를 통해 VC 펀드에 출자하며, R&D 세액공제로 연구개발비 부담을 덜어준다. 개별 제도의 효과를 분석한 연구는 많이 축적되어 있으나, 같은 재정을 투입할 때 어느 제도의 효과가 더 큰지를 비교한 연구는 드물다.\n본고에서는 한국 경제의 주요 지표에 맞춘 모형을 이용하여 〈표 1〉의 지원 수단을 비교하였다. 각 수단은 20년간 시행되는 것으로 가정하였으며, 이에 드는 재정지출은 모두 연간 소비의 0.01%(현재가치 기준)로 같게 하였다.\n\n〈표 1〉 비교 대상 지원 수단\n\n\n\n\n\n\n\n지원 수단\n지원 방식\n국내 제도 및 규모\n\n\n\n\n연계 후속대출\nVC 투자기업이 후속투자를 받을 때 보증부 대출을 함께 제공\n투자연계보증 연 2,400억~3,700억 원(VC 투자의 4~7%)\n\n\n은행 대출한도 확대\n보증을 바탕으로 기업이 은행에서 빌릴 수 있는 금액을 확대\n신용보증기금·기술보증기금 보증잔액 91조 원(2024년 말)\n\n\n보증료 인하\n보증 이용기업이 부담하는 수수료를 인하\n상동\n\n\n공공 출자\n민간이 운용하는 VC 펀드에 정부가 출자(초기·후속 단계로 구분)\n모태펀드 누적 출자약정 17.0조 원(2025년 말)\n\n\nR&D 세액공제\n연구개발비의 일부를 세금에서 공제\n중소기업 공제율 25%(일반 R&D, 당기 지출 기준)\n\n\n\n세액공제는 다시 두 경우로 나누었다. 적자기업은 낼 세금이 없어 공제를 받아도 당장 활용하지 못하고 이후 연도로 이월해야 하는데, VC 투자기업은 대부분 적자 상태에 있다. 이에 따라 VC 투자기업이 추가된 공제액의 20%만 활용할 수 있는 경우와 전액을 활용할 수 있는 경우를 각각 계산하였다."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html#대출-지원의-효과가-가장-크고-세액공제의-효과가-가장-작았다",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html#대출-지원의-효과가-가장-크고-세액공제의-효과가-가장-작았다",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "1. 대출 지원의 효과가 가장 크고 세액공제의 효과가 가장 작았다",
     "text": "1. 대출 지원의 효과가 가장 크고 세액공제의 효과가 가장 작았다\n〈그림 1〉은 지원 수단별 효과를 비교한 것이다. 국내 통계로는 창업 초기 기업에 대한 VC 자금이 얼마나 부족한지를 알 수 없으므로, 투자를 신청한 기업 가운데 5곳 중 1곳, 2곳 중 1곳, 모든 기업이 투자를 받는 세 경우를 나누어 살펴보았다.\n\n\n\n〈그림 1〉 지원 수단별 후생효과. 재정지출 규모를 같게 하고 20년간 시행한 결과이며, 후생 증가는 소비가 매년 영구적으로 늘어나는 효과로 환산하였다. 세액공제의 ’활용’은 추가된 공제액 중 VC 투자기업이 실제로 이용할 수 있는 비율을 뜻한다. *는 대출한도를 약 12% 확대한 결과로, 축의 범위를 벗어나 막대를 줄여 표시하였다.\n\n\n연계 후속대출과 은행 대출한도 확대는 세 경우 모두 1, 2위를 차지하였다. 초기 자금이 부족할 때는 연계 후속대출이 앞섰고, 충분할 때는 은행 대출한도 확대가 근소하게 앞섰다. 후속 단계에 대한 공공 출자의 효과는 은행 대출한도 확대의 5분의 1에서 5분의 2 수준이었다. 다만 모형에서는 펀드 회수액이 출자액을 웃돌아, 회수액까지 고려한 순지출 기준으로는 재정 부담이 발생하지 않았다.\n보증료 인하는 효과가 작았다. 지출의 80% 이상이 이미 보증을 이용하고 있던 기업의 수수료를 낮추는 데 쓰였기 때문이다. 세액공제는 VC 투자기업이 전액을 활용할 수 있으면 초기 자금 여건과 관계없이 후생이 감소하였고, 20%만 활용할 수 있을 때에는 효과가 0에 가까웠다.\n한편 초기 자금이 부족한 경우(2곳 중 1곳 투자)의 연계 후속대출 효과(+555.3)는 다른 수치와 구분하여 볼 필요가 있다. 이 경우에는 대출한도를 소폭 늘려도 재정지출이 거의 늘지 않아, 다른 수단과 같은 규모를 지출하려면 한도를 약 12% 확대하여야 한다. 즉 이 수치는 정책의 강도가 높아진 결과이며, 한도를 1% 늘릴 때의 효과는 은행 대출한도 확대의 절반에 못 미친다."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html#vc-자금이-부족하면-세액공제가-투자받는-기업의-수를-줄인다",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html#vc-자금이-부족하면-세액공제가-투자받는-기업의-수를-줄인다",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "2. VC 자금이 부족하면 세액공제가 투자받는 기업의 수를 줄인다",
     "text": "2. VC 자금이 부족하면 세액공제가 투자받는 기업의 수를 줄인다\n세액공제는 연구인력의 고용비용을 낮추는 제도이므로 혁신을 늘릴 것으로 기대된다. 투자를 받은 개별 기업만 보면 실제로 혁신이 늘어난다. 그러나 VC 자금의 총액이 한정되어 있으면 기업 전체로는 결과가 달라진다. 〈그림 2〉는 연구비용이 1% 낮아지는 경우를 예로 들어 그 과정을 보인 것이다.\n\n\n\n〈그림 2〉 세액공제로 연구비용이 1% 낮아질 때의 변화. 임금과 신청기업, VC 자금 총액이 변하지 않는다고 가정하고 펀드 관리비용을 제외한 예시이다.\n\n\n연구비용이 1% 낮아지면 투자받은 기업은 연구인력을 2% 늘린다. 공제액은 인건비를 지급한 뒤에야 들어오므로 그때까지 필요한 자금은 VC가 먼저 부담하여야 하고, 기업당 필요한 VC 자금도 2% 증가한다. VC 자금의 총액이 그대로라면 투자받는 기업은 2% 감소한다. 반면 연구인력을 2% 늘려도 기업당 혁신은 1% 증가하는 데 그친다. 그 결과 VC 투자기업 전체의 혁신은 1% 감소한다.\n적자기업에 세액공제를 현금으로 환급하는 방안에도 같은 원리가 적용된다. 환급 시기를 인건비 지급 시점으로 앞당기면 후생 감소폭이 절반에서 4분의 3 정도 축소되었으나, 감소 자체는 해소되지 않았다.\n연계 후속대출은 반대로 작용한다. 기업이 필요로 하는 자금의 일부를 은행이 부담하므로 같은 VC 자금으로 더 많은 기업에 투자할 수 있다."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html#세액공제와-공공-출자의-효과는-vc-자금이-부족한지에-따라-달라졌다",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html#세액공제와-공공-출자의-효과는-vc-자금이-부족한지에-따라-달라졌다",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "3. 세액공제와 공공 출자의 효과는 VC 자금이 부족한지에 따라 달라졌다",
     "text": "3. 세액공제와 공공 출자의 효과는 VC 자금이 부족한지에 따라 달라졌다\n이러한 결과가 한국에만 해당하는지를 확인하기 위해, 기술과 선호는 한국의 값으로 고정하고 VC 자금과 보증의 규모를 바꾼 76개 가상 경제에서 같은 계산을 반복하였다.\n\n\n\n〈그림 3〉 VC 자금 여건과 정책효과. 점 하나가 가상 경제 하나를 나타내며, 오른쪽에 있을수록 VC 자금이 풍부하다. 정책의 시작과 종료 시기를 제외한 장기균형 기준으로 계산하여 〈그림 1〉의 수치와 다소 차이가 있다.\n\n\n세액공제(전액 활용)는 초기와 후속 단계의 VC 자금이 모두 충분한 17개 경제에서만 후생을 높였고, 나머지 59개 경제에서는 후생을 낮추었다. 후속 단계에 대한 공공 출자는 이와 반대로 후속 자금이 부족한 경제에서만 효과가 있었다. 두 결과 모두 예외가 없었다. 또한 VC 자금이 부족한 59개 경제 중 57개에서 연계 후속대출과 은행 대출한도 확대가 1, 2위를 차지하였다.\n〈표 2〉는 이를 주요국의 금융구조에 대응시켜 정리한 것이다. 각국의 VC 투자와 보증 규모만을 반영한 유형이므로 해당 국가에 대한 예측으로 보기는 어렵다.\n\n〈표 2〉 금융구조 유형별 정책효과\n\n\n\n\n\n\n\n\n\n금융구조 유형\nVC 자금\n효과가 가장 큰 수단\n공공 출자(후속)\n세액공제(전액 활용)\n\n\n\n\n한국\n부족\n연계 후속대출 또는 은행 대출한도 확대\n후생 증가\n후생 감소\n\n\n일본형\n매우 부족\n연계 후속대출\n후생 증가\n후생 감소\n\n\n유럽형\n부족\n연계 후속대출 또는 은행 대출한도 확대\n후생 증가\n후생 감소\n\n\n미국형\n충분\n대체로 은행 대출한도 확대\n효과 없음\n후생 증가"
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html#가정에-따라-결과가-달라질-수-있다",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html#가정에-따라-결과가-달라질-수-있다",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "4. 가정에 따라 결과가 달라질 수 있다",
     "text": "4. 가정에 따라 결과가 달라질 수 있다\n이상의 결과는 모형의 가정에 의존하며, 그중 영향이 큰 것은 〈표 3〉과 같다. 특히 VC 투자기업 가운데 후속투자를 신청하는 기업의 비율이 중요하다. 국내 통계에는 후속투자를 받은 기업만 집계되고 신청한 기업은 집계되지 않아, 이 비율은 자료로 확인되지 않는다.\n\n〈표 3〉 주요 가정과 결과의 변화\n\n\n\n\n\n\n\n가정\n결과가 유지되는 범위\n범위를 벗어난 경우\n\n\n\n\n후속투자 신청 비율\nVC 투자기업의 85% 이상이 신청\n80%이면 세 경우 중 두 경우에서 후속 자금이 충분해져, 연계 후속대출과 후속 단계 공공 출자의 효과가 사라지고 초기 단계 공공 출자가 은행 대출한도 확대에 이어 2위\n\n\n민간 VC 자금의 반응\n투자 수요가 1% 늘 때 0.75% 이하로 증가\n1% 증가하면 은행 대출한도 확대가 1위이고 연계 후속대출의 효과는 대부분 소멸하며 세액공제의 효과는 양(+)으로 전환\n\n\n신생기업의 혁신이 성장에 기여하는 정도\n기준값의 절반 이상\n기준값의 10분의 1 이하이면 두 대출 수단이 최하위\n\n\n\n은행 대출한도 확대는 후속투자 신청 비율을 어떻게 가정하더라도 1위 또는 2위를 유지하여 가장 안정적인 결과를 보였다. 한편 모형의 보증 부도율은 실제의 6분의 1 정도로 낮다. 보증손실을 실제 수준에 가깝게 6~8배로 늘려 다시 계산하면 대출 지원의 효과는 7~22% 줄어들지만, 두 대출 수단이 1, 2위이고 세액공제가 최하위라는 결과는 바뀌지 않았다."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html#시사점",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html#시사점",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "시사점",
     "text": "시사점\n첫째, 공공 출자는 규모를 정하기에 앞서 어느 단계의 자금이 부족한지를 확인할 필요가 있다. 자금이 충분한 단계에 출자하면 효과를 기대하기 어렵다.\n둘째, VC 투자기업에 대한 대출과 보증은 확대할 여지가 있다. 투자연계보증은 현재 VC 투자의 4~7% 수준이다. 다만 이는 후속투자 자금이 부족하다는 전제에서 성립한다.\n셋째, 보증제도는 보증료율을 낮추기보다 대출한도에 묶여 있는 기업의 한도를 늘리는 편이 효과적이다.\n넷째, 세액공제의 환급 확대는 VC 자금 여건을 함께 고려하여 신중하게 검토할 필요가 있다.\n다섯째, 새로운 지원제도의 비용은 기존 제도의 지출 변화까지 포함하여 산정하여야 한다. 모형에서 두 대출 수단에 드는 재정지출의 87~98%는 보증손실이 아니라 늘어난 연구인건비에 적용되는 기존 세액공제에서 발생하였다.\n아울러 후속투자 신청 건수와 초기 투자의 신청·승인 현황을 통계로 작성할 필요가 있다. 이 자료가 있으면 한국의 VC 자금이 어느 단계에서 부족한지를 직접 확인할 수 있고, 어느 수단을 우선할지도 보다 분명하게 판단할 수 있을 것으로 기대된다.\n본고의 결과는 소규모 재정지출을 가정한 모형분석이므로 적정 예산 규모를 판단하는 근거로 사용하기에는 한계가 있다. VC 자금이 늘어날 때 기업가치가 함께 오르는 효과와 가계 간 분배 효과도 고려하지 않았다."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-ko/index.html#working-paper",
     "href": "posts/2026-12-which-constraint-binds-ko/index.html#working-paper",
-    "title": "같은 재정이라면 세액공제보다 대출의 효과가 컸다",
+    "title": "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다",
     "section": "Working paper",
     "text": "Working paper\n모형의 구조와 추정 방법, 전체 분석 결과는 영문 Working Paper에 수록되어 있다.\nPDF 내려받기\n\n권장 인용\n\nKim, Hyunhak (2026). “Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits.” Working Paper, November."
   },
@@ -655,7 +655,7 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "Dec 31, 2026\n\n\n English Fund What Is Scarce Governments support young innovative firms with loan guarantees, public venture capital and R&D tax credits. Compared at the same budget in a model of the Korean economy, loans do the most and the tax credit the least. Whether the tax credit and public venture capital work at all depends on whether venture money is short. \n 한국어 같은 재정이라면 세액공제보다 대출의 효과가 컸다 벤처·혁신기업에 대한 재정지원 수단의 효과를 같은 재정지출을 기준으로 비교하였다. 벤처캐피탈(VC) 투자기업에 대한 대출과 은행 대출한도 확대의 효과가 가장 컸고, R&D 세액공제의 효과가 가장 작았다. 세액공제와 공공 출자의 효과는 VC 자금이 부족한지에 따라 달라졌다. \n\n\n\n\nOct 5, 2026\n\n\n English Coins Made of Bank Collateral Stablecoin issuers hold the Treasury bills that banks hold to meet the liquidity coverage ratio. Modelled as the rule works in practice, the premium on bank collateral starts rising when the stock of coins is about twice today’s, well before the regulatory threshold; bills crowd out about 2.4 times as much as bank deposits; and discount-window readiness and a recycled Federal Reserve deposit share beat an issuance cap at every stock. \n\n\n\n\nOct 2, 2026\n\n\n English Two Weeks to the Pump About 80 percent of each change in Korea’s cap on refiners’ supply prices reached pump prices within two weeks, faster where stations are more numerous and at self-service and highway stations, and cuts travelled faster than increases. The cap stayed below the supply price implied by international product prices throughout, and the gap was absorbed by refiners and the fuel-tax cut, not by station margins. \n 한국어 기름값 상한, 주유소까지 2주 걸렸다 정부가 정유사 공급가격 상한을 바꾸면 2주 안에 그 폭의 약 80%가 주유소 가격에 반영됐다. 주유소가 많은 동네와 셀프 주유소에서 더 빨랐고, 내릴 때가 올릴 때보다 빨랐다. 상한은 시행 내내 원가 추정치보다 낮았고, 그 차이는 주유소가 아니라 정유사와 유류세 인하가 떠안았다. \n\n\n\n\nSep 29, 2026\n\n\n English Cheaper but Farther Holding the workplace fixed, a municipality whose standardized rent is 10 percent higher is chosen about 10 percent less often as a residence by young Korean wage workers. This note sets out where that gradient comes from — persistent differences between municipalities, confined to the capital region — and what a handful of cities at the capital boundary do to the sharpest contrast. \n 한국어 비싼 직장, 먼 집 근무지를 고정할 경우 표준화 임대료가 10% 높은 시군구가 청년층 임금근로자의 거주지로 선택될 상대 승산은 약 10% 낮은 것으로 추정되었다. 동 임대료 계수는 시군구 간 임대료 수준의 지속적 격차에서 비롯되며 수도권 거주지에 국한되어 나타난다. 본고는 이 결과의 근거와 함께, 수도권에 인접한 소수의 비수도권 도시가 추정 결과에 미치는 영향을 정리한다. \n\n\n\n\nSep 20, 2026\n\n\n English Where Imported Climate Risk Stops Korean manufacturers run 1,399 geocoded plants abroad and draw a third of their embodied value added from foreign suppliers. This note sets out how far a severe flood, drought or heatwave at those sites travels into a firm’s accounts — and where country-average exposure data go wrong. \n 한국어 해외 공장의 기후변화 위험은 어디까지 전파되는가? 한국 상장 제조기업이 공시한 해외 생산 사업장은 약 1,900개이며, 제조업 전체는 체화 부가가치의 3분의 1가량을 해외에서 조달하고 있다. 해당 사업장에서 실현된 극심한 홍수·가뭄·폭염이 기업 재무제표에 어느 정도 전달되는지, 그리고 통상적인 국가평균 익스포저 측정이 어떤 오차를 발생시키는지를 분석하였다. \n\n\n\n\nSep 17, 2026\n\n\n English The Distribution of Spending Out of Cash Transfers About three-quarters of Korean households spend almost none of an increase in public transfers, while a quarter spend about a sixth of it. This note sets out what fourteen years of survey data establish — and why the spenders are hard to find in advance. \n 한국어 네 집 중 세 집은 받은 돈을 쓰지 않았다 한국 가계의 약 4분의 3은 공적 이전소득 증가분을 거의 소비하지 않는 반면, 약 4분의 1은 그 6분의 1가량을 소비하는 것으로 나타났다. 14개 연도 조사자료를 통해 이러한 분포를 확인하고, 관측 가능한 특성만으로는 고반응 가구를 사전에 식별하기 어려운 이유를 분석하였다. \n\n\n\n\nSep 14, 2026\n\n\n English Capital Flows in an Exchange-Rate Reversal The won weakened through the first half of 2026 and then strengthened faster in July and August. This note sets out how far the public data carry an explanation — and where they stop. \n 한국어 환율이 돌아선 두 달, 네 개의 통계가 어긋났다 2026년 원화는 상반기 중 약세를 보인 뒤 7~8월 중 더 큰 폭으로 강세 전환하였다. 공개자료가 뒷받침하는 해석의 범위와 그 한계를 점검하였다. \n\n\n\nNo matching items",
+    "text": "Dec 31, 2026\n\n\n English When Venture Capital Runs Short, Tax Credits Can Backfire When venture money is short, an R&D tax credit makes each funded start-up need a larger round, so fewer of them get funded. In a model of the Korean economy, the same budget does more as loans to VC-backed firms or as higher bank loan limits. \n 한국어 VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다 벤처캐피탈(VC) 자금이 부족할 때 R&D 세액공제를 늘리면 기업당 투자 규모가 커져 투자받는 기업이 줄어드는 것으로 분석되었다. 같은 재정이라면 VC 투자기업에 대한 대출과 은행 대출한도 확대의 효과가 더 컸다. \n\n\n\n\nOct 5, 2026\n\n\n English Coins Made of Bank Collateral Stablecoin issuers hold the Treasury bills that banks hold to meet the liquidity coverage ratio. Modelled as the rule works in practice, the premium on bank collateral starts rising when the stock of coins is about twice today’s, well before the regulatory threshold; bills crowd out about 2.4 times as much as bank deposits; and discount-window readiness and a recycled Federal Reserve deposit share beat an issuance cap at every stock. \n\n\n\n\nOct 2, 2026\n\n\n English Two Weeks to the Pump About 80 percent of each change in Korea’s cap on refiners’ supply prices reached pump prices within two weeks, faster where stations are more numerous and at self-service and highway stations, and cuts travelled faster than increases. The cap stayed below the supply price implied by international product prices throughout, and the gap was absorbed by refiners and the fuel-tax cut, not by station margins. \n 한국어 기름값 상한, 주유소까지 2주 걸렸다 정부가 정유사 공급가격 상한을 바꾸면 2주 안에 그 폭의 약 80%가 주유소 가격에 반영됐다. 주유소가 많은 동네와 셀프 주유소에서 더 빨랐고, 내릴 때가 올릴 때보다 빨랐다. 상한은 시행 내내 원가 추정치보다 낮았고, 그 차이는 주유소가 아니라 정유사와 유류세 인하가 떠안았다. \n\n\n\n\nSep 29, 2026\n\n\n English Cheaper but Farther Holding the workplace fixed, a municipality whose standardized rent is 10 percent higher is chosen about 10 percent less often as a residence by young Korean wage workers. This note sets out where that gradient comes from — persistent differences between municipalities, confined to the capital region — and what a handful of cities at the capital boundary do to the sharpest contrast. \n 한국어 비싼 직장, 먼 집 근무지를 고정할 경우 표준화 임대료가 10% 높은 시군구가 청년층 임금근로자의 거주지로 선택될 상대 승산은 약 10% 낮은 것으로 추정되었다. 동 임대료 계수는 시군구 간 임대료 수준의 지속적 격차에서 비롯되며 수도권 거주지에 국한되어 나타난다. 본고는 이 결과의 근거와 함께, 수도권에 인접한 소수의 비수도권 도시가 추정 결과에 미치는 영향을 정리한다. \n\n\n\n\nSep 20, 2026\n\n\n English Where Imported Climate Risk Stops Korean manufacturers run 1,399 geocoded plants abroad and draw a third of their embodied value added from foreign suppliers. This note sets out how far a severe flood, drought or heatwave at those sites travels into a firm’s accounts — and where country-average exposure data go wrong. \n 한국어 해외 공장의 기후변화 위험은 어디까지 전파되는가? 한국 상장 제조기업이 공시한 해외 생산 사업장은 약 1,900개이며, 제조업 전체는 체화 부가가치의 3분의 1가량을 해외에서 조달하고 있다. 해당 사업장에서 실현된 극심한 홍수·가뭄·폭염이 기업 재무제표에 어느 정도 전달되는지, 그리고 통상적인 국가평균 익스포저 측정이 어떤 오차를 발생시키는지를 분석하였다. \n\n\n\n\nSep 17, 2026\n\n\n English The Distribution of Spending Out of Cash Transfers About three-quarters of Korean households spend almost none of an increase in public transfers, while a quarter spend about a sixth of it. This note sets out what fourteen years of survey data establish — and why the spenders are hard to find in advance. \n 한국어 네 집 중 세 집은 받은 돈을 쓰지 않았다 한국 가계의 약 4분의 3은 공적 이전소득 증가분을 거의 소비하지 않는 반면, 약 4분의 1은 그 6분의 1가량을 소비하는 것으로 나타났다. 14개 연도 조사자료를 통해 이러한 분포를 확인하고, 관측 가능한 특성만으로는 고반응 가구를 사전에 식별하기 어려운 이유를 분석하였다. \n\n\n\n\nSep 14, 2026\n\n\n English Capital Flows in an Exchange-Rate Reversal The won weakened through the first half of 2026 and then strengthened faster in July and August. This note sets out how far the public data carry an explanation — and where they stop. \n 한국어 환율이 돌아선 두 달, 네 개의 통계가 어긋났다 2026년 원화는 상반기 중 약세를 보인 뒤 7~8월 중 더 큰 폭으로 강세 전환하였다. 공개자료가 뒷받침하는 해석의 범위와 그 한계를 점검하였다. \n\n\n\nNo matching items",
     "crumbs": [
       "Blog"
     ]
@@ -1081,63 +1081,63 @@
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html",
     "href": "posts/2026-12-which-constraint-binds-en/index.html",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "",
-    "text": "Korean version — 같은 재정이라면 세액공제보다 대출의 효과가 컸다\nThis note summarizes the working paper Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits (November 2026) without equations."
+    "text": "Korean version — VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다\nThis note summarizes the working paper Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits (November 2026) without equations."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html#in-brief",
     "href": "posts/2026-12-which-constraint-binds-en/index.html#in-brief",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "In brief",
     "text": "In brief\n\nAt the same budget, two kinds of loan support do the most: guaranteed loans to firms that already have venture capital (VC), and higher bank loan limits.\nThe R&D tax credit does the least. When VC-backed firms can use all of it, it lowers welfare, because each funded firm needs a larger round and a fixed pool of venture money reaches fewer firms.\nWhether the tax credit and public venture capital work depends on whether venture money is short. The same pattern appears in all 76 hypothetical economies in the paper.\nPublished Korean data do not show whether follow-on venture money is short. A count of firms applying for follow-on rounds would settle it."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html#the-question",
     "href": "posts/2026-12-which-constraint-binds-en/index.html#the-question",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "The question",
     "text": "The question\nGovernments help young innovative firms in several ways. They guarantee bank loans, invest in private VC funds, and give tax credits for research spending. Many studies evaluate one of these programs at a time. Few ask which one achieves more for the same money.\nThe paper does this in a model fitted to the Korean economy, where all of these programs operate at scale. Each instrument in Table 1 runs for twenty years and costs the same: 0.01 percent of one year’s consumption, in present value.\n\nTable 1. The instruments compared\n\n\n\n\n\n\n\nInstrument\nWhat it does\nIn Korea\n\n\n\n\nLoans to VC-backed firms\nAdds a guaranteed bank loan to a follow-on VC round\nInvestment-linked guarantees: KRW 0.24–0.37 trillion a year, 4–7% of VC investment\n\n\nBank credit lines\nRaises the amount a firm can borrow against a public guarantee\nKRW 91 trillion of guarantees outstanding at the two national funds, end of 2024\n\n\nGuarantee fee cut\nLowers the fee that guaranteed borrowers pay\nSame programs\n\n\nPublic VC funding\nPuts public money into privately managed VC funds, at the initial or the follow-on stage\nKorea Fund of Funds: KRW 17.0 trillion committed by the end of 2025\n\n\nR&D tax credit\nReturns part of research spending through the tax system\n25% of current R&D spending for small and medium-sized firms\n\n\n\nThe tax credit appears twice. A firm that makes a loss owes no tax, so it cannot use the credit right away and has to carry it forward, and most VC-backed firms make losses. The paper therefore looks at a credit of which VC-backed firms can use only 20 percent and at one they can use in full."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html#loans-came-first-the-tax-credit-last",
     "href": "posts/2026-12-which-constraint-binds-en/index.html#loans-came-first-the-tax-credit-last",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "Loans came first, the tax credit last",
     "text": "Loans came first, the tax credit last\nKorean statistics do not reveal how scarce venture money is for firms seeking their first round. Figure 1 therefore shows three cases, in which one in five applicants, one in two, or all of them are funded.\n\n\n\nFigure 1. Welfare effects at the same budget. Each instrument runs for twenty years. Gains are expressed as an equivalent permanent rise in consumption. “Usable” is the share of the additional credit that VC-backed firms can use. *Off the scale, bar shortened; this result requires raising the loan limit by about 12 percent.\n\n\nThe two loan instruments take the first two places in every case. Loans to VC-backed firms lead when initial money is scarce, and bank credit lines lead by a small margin when it is not. Public VC funding at the follow-on stage achieves between one fifth and two fifths as much as credit lines. It has one advantage that this comparison leaves out: in the model, the funds pay back more than the government puts in, so the net cost is below zero.\nThe fee cut does little, because more than 80 percent of the money goes to firms that already had a guarantee. The tax credit lowers welfare in all three cases when VC-backed firms can use it in full, and has almost no effect when they can use a fifth of it.\nThe figure of 555.3 in the middle case needs care. There, a small increase in lending costs the budget almost nothing, so spending the same amount as the other instruments takes a much larger policy, a rise of about 12 percent in the loan limit. The number reflects the size of that policy. For each 1 percent increase in the limit, loans to VC-backed firms gain less than half as much as bank credit lines."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html#why-a-tax-credit-can-mean-fewer-funded-firms",
     "href": "posts/2026-12-which-constraint-binds-en/index.html#why-a-tax-credit-can-mean-fewer-funded-firms",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "Why a tax credit can mean fewer funded firms",
     "text": "Why a tax credit can mean fewer funded firms\nA tax credit makes researchers cheaper, so one would expect more innovation. That is true for each firm that gets funded. It need not be true for all firms together when the pool of venture money is fixed. Figure 2 follows a 1 percent fall in research costs.\n\n\n\nFigure 2. What happens when a tax credit lowers research costs by 1 percent. An illustration that holds wages, the set of applicants and total VC money fixed and leaves out the funds’ management costs.\n\n\nEach funded firm hires 2 percent more researchers. The credit arrives only after salaries have been paid, so the VC fund has to advance the money, and each firm needs 2 percent more of it. With the same total, 2 percent fewer firms are funded. The firms that remain innovate only 1 percent more, because doubling a research team does not double its results. In total, innovation by VC-backed firms falls by 1 percent.\nPaying the credit in cash to loss-making firms does not remove the problem. If the cash arrives on payday, the welfare loss shrinks by half to three quarters, but a loss remains.\nLoans to VC-backed firms work the other way. The bank covers part of what each firm needs, so the same venture money reaches more firms."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html#what-matters-is-whether-venture-money-is-short",
     "href": "posts/2026-12-which-constraint-binds-en/index.html#what-matters-is-whether-venture-money-is-short",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "What matters is whether venture money is short",
     "text": "What matters is whether venture money is short\nTo see whether this is specific to Korea, the paper keeps Korean technology and preferences and changes only the amounts of venture money and loan guarantees. This gives 76 hypothetical economies.\n\n\n\nFigure 3. Venture money and policy effects. Each dot is one hypothetical economy; venture money is more plentiful to the right. Effects are computed for the long run, without the start and the end of the policy, so the values for Korea differ slightly from Figure 1.\n\n\nThe fully usable tax credit raises welfare in the 17 economies where venture money is sufficient at both stages and lowers it in the other 59. Public funding at the follow-on stage has an effect only where follow-on money is short. Neither rule has an exception. In 57 of the 59 economies where venture money is short, the two loan instruments rank first and second.\nTable 2 applies this to types of financial structure. The types use only each country’s VC investment and guarantee volume and are not forecasts for those countries.\n\nTable 2. Policy effects by type of financial structure\n\n\n\n\n\n\n\n\n\nType\nVenture money\nMost effective\nPublic VC funding (follow-on)\nTax credit (fully usable)\n\n\n\n\nKorea\nShort\nLoans to VC-backed firms or bank credit lines\nRaises welfare\nLowers welfare\n\n\nJapan type\nVery short\nLoans to VC-backed firms\nRaises welfare\nLowers welfare\n\n\nEurope type\nShort\nLoans to VC-backed firms or bank credit lines\nRaises welfare\nLowers welfare\n\n\nUS type\nSufficient\nBank credit lines in most cases\nNo effect\nRaises welfare"
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html#what-would-change-the-answer",
     "href": "posts/2026-12-which-constraint-binds-en/index.html#what-would-change-the-answer",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "What would change the answer",
     "text": "What would change the answer\nThe results rest on assumptions, and three of them matter most. The first is the share of VC-backed firms that seek a follow-on round. Korean statistics count the firms that receive one but not those that ask for one.\n\nTable 3. Key assumptions\n\n\n\n\n\n\n\nAssumption\nResults hold if\nOtherwise\n\n\n\n\nFirms seeking a follow-on round\nAt least 85% of VC-backed firms do\nAt 80%, follow-on money is sufficient in two of the three cases. Loans to VC-backed firms and follow-on public funding lose their effect, and initial-stage public funding ranks second behind bank credit lines\n\n\nResponse of private VC to demand\nSupply rises by at most 0.75% when demand rises by 1%\nAt 1%, bank credit lines come first, loans to VC-backed firms lose most of their effect, and the tax credit turns positive\n\n\nContribution of young firms’ innovation to growth\nAt least half the assumed strength\nAt a tenth or less, the two loan instruments rank last\n\n\n\nBank credit lines are the most dependable: they rank first or second at every follow-on share tested. The model also understates how often guaranteed loans default, by a factor of about six. Raising guarantee losses six- to eightfold cuts the gains from the loan instruments by 7 to 22 percent, but they stay in the first two places and the tax credit stays last."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html#what-it-means-for-policy",
     "href": "posts/2026-12-which-constraint-binds-en/index.html#what-it-means-for-policy",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "What it means for policy",
     "text": "What it means for policy\n\nFind the stage that is short of money before deciding how much public VC funding to provide. Public money added where private money is already sufficient has no effect.\nThere is room for more lending to VC-backed firms in Korea, where investment-linked guarantees amount to 4–7 percent of VC investment. This holds as long as follow-on money is short.\nFor guarantees, raise loan limits rather than cut fees. Higher limits help the firms that cannot borrow enough. Fee cuts mostly go to firms that already can.\nBe cautious about making tax credits refundable while venture money is short.\nCost new programs together with existing ones. In the model, 87 to 98 percent of the spending on the two loan instruments is existing tax credit paid on additional research payroll, and guarantee losses are the small remainder.\nCollect data on applications. Counts of firms applying for first and follow-on rounds would show at which stage Korean venture money is short.\n\nThe comparison is for a small policy in a model, so it does not say how large the budget should be. It also leaves out the possibility that more venture money raises company valuations, and it does not ask who gains among households."
   },
   {
     "objectID": "posts/2026-12-which-constraint-binds-en/index.html#working-paper",
     "href": "posts/2026-12-which-constraint-binds-en/index.html#working-paper",
-    "title": "Fund What Is Scarce",
+    "title": "When Venture Capital Runs Short, Tax Credits Can Backfire",
     "section": "Working paper",
     "text": "Working paper\nThe model, the estimation and the full results are in the working paper (PDF).\n\nSuggested citation\n\nKim, Hyunhak (2026). “Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits.” Working Paper, November."
   },

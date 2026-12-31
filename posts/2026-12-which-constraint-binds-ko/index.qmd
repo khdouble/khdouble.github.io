@@ -1,7 +1,7 @@
 ---
-title: "같은 재정이라면 세액공제보다 대출의 효과가 컸다"
-subtitle: "벤처·혁신기업 재정지원 수단의 효과 비교와 정책적 시사점"
-description: "벤처·혁신기업에 대한 재정지원 수단의 효과를 같은 재정지출을 기준으로 비교하였다. 벤처캐피탈(VC) 투자기업에 대한 대출과 은행 대출한도 확대의 효과가 가장 컸고, R&D 세액공제의 효과가 가장 작았다. 세액공제와 공공 출자의 효과는 VC 자금이 부족한지에 따라 달라졌다."
+title: "VC 가뭄에 세액공제 늘리면 투자받는 벤처 줄어든다"
+subtitle: "대출, 공공 출자, R&D 세액공제의 효과 비교와 정책적 시사점"
+description: "벤처캐피탈(VC) 자금이 부족할 때 R&D 세액공제를 늘리면 기업당 투자 규모가 커져 투자받는 기업이 줄어드는 것으로 분석되었다. 같은 재정이라면 VC 투자기업에 대한 대출과 은행 대출한도 확대의 효과가 더 컸다."
 date: 2026-12-31
 categories: [한국어, 벤처캐피탈, 재정정책]
 lang: ko
@@ -12,7 +12,7 @@ image-alt: "같은 재정지출을 기준으로 일곱 가지 지원 수단의 �
 ---
 
 ::: {.callout-note appearance="simple"}
-**English version** — [Fund What Is Scarce](../2026-12-which-constraint-binds-en/)
+**English version** — [When Venture Capital Runs Short, Tax Credits Can Backfire](../2026-12-which-constraint-binds-en/)
 
 본고는 Working Paper [Which Constraint Binds? Public Venture Capital, Credit Guarantees, and R&D Tax Credits](https://khdouble.github.io/files/wp/which-constraint-binds-credit-guarantees-public-vc-rd-tax-credits.pdf)(2026년 11월)의 주요 내용을 수식 없이 정리한 것이다.
 :::
