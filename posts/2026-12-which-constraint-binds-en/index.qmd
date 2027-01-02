@@ -32,7 +32,7 @@ The paper does this in a model fitted to the Korean economy, where all of these 
 
 | Instrument | What it does | In Korea |
 |:---|:------|:------|
-| Loans to VC-backed firms | Adds a guaranteed bank loan to a follow-on VC round | Investment-linked guarantees: KRW 0.24–0.37 trillion a year, 4–7% of VC investment |
+| Loans to VC-backed firms | Adds a guaranteed bank loan to a follow-on VC round | Investment-linked guarantees: KRW 0.24–0.37 trillion a year; 4–7% of VC investment in 2023–2024 |
 | Bank credit lines | Raises the amount a firm can borrow against a public guarantee | KRW 91 trillion of guarantees outstanding at the two national funds, end of 2024 |
 | Guarantee fee cut | Lowers the fee that guaranteed borrowers pay | Same programs |
 | Public VC funding | Puts public money into privately managed VC funds, at the initial or the follow-on stage | Korea Fund of Funds: KRW 17.0 trillion committed by the end of 2025 |
@@ -102,7 +102,7 @@ Bank credit lines are the most dependable: they rank first or second at every fo
 ## What it means for policy
 
 - **Find the stage that is short of money before deciding how much public VC funding to provide.** Public money added where private money is already sufficient has no effect.
-- **There is room for more lending to VC-backed firms in Korea**, where investment-linked guarantees amount to 4–7 percent of VC investment. This holds as long as follow-on money is short.
+- **There is room for more lending to VC-backed firms in Korea**, where investment-linked guarantees amounted to 4–7 percent of VC investment in 2023–2024. This holds as long as follow-on money is short.
 - **For guarantees, raise loan limits rather than cut fees.** Higher limits help the firms that cannot borrow enough. Fee cuts mostly go to firms that already can.
 - **Be cautious about making tax credits refundable while venture money is short.**
 - **Cost new programs together with existing ones.** In the model, 87 to 98 percent of the spending on the two loan instruments is existing tax credit paid on additional research payroll, and guarantee losses are the small remainder.
